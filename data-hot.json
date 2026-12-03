@@ -1,13 +1,13 @@
 {
   "tier": "hot",
-  "checkedAt": "2026-12-02T09:29:37.220Z",
-  "durationSec": 125,
+  "checkedAt": "2026-12-03T11:59:59.289Z",
+  "durationSec": 105,
   "counts": {
     "total": 3531,
     "available": 78
   },
   "baselineDone": true,
-  "lastError": null,
+  "lastError": "281/707 batches failed: HTTP 403 (page: \"Access Denied\")",
   "events": [
     {"p":"TACO","from":"A","to":"N","at":"2026-11-30T22:57:08.972Z"},
     {"p":"BEAT","from":"A","to":"N","at":"2026-11-30T22:57:08.972Z"},
